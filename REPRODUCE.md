@@ -4,7 +4,7 @@ The original baseline was built on 2026-10-29 from the gnwt.ca PDFs retrieved on
 The first table records the original baseline script hashes; the current synchronized tools are listed below. The sha256 of every PDF the build read is in [`data/source-sha256.tsv`](data/source-sha256.tsv), so a copy
 of those files can be checked byte for byte before rebuilding. How the files were retrieved is not part of this
 record. No AI model writes or changes legal text, and none runs at build time; the scripts were written by an AI
-coding agent (Claude, Anthropic) working for Lexifina.
+coding agent working for Lexifina.
 
 | Script | sha256 |
 | --- | --- |
